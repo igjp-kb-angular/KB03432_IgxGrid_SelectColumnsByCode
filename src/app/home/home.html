@@ -1,0 +1,8 @@
+<button (click)="selectColumns()">CompanyName 列と Address 列を選択</button>
+<button (click)="deselectColumns()">CompanyName 列と Address 列の選択を解除</button>
+<button (click)="selectAllColumns()">全ての列を選択</button>
+<button (click)="deselectAllColumns()">全ての列の選択を解除</button>
+
+<div class="grid-wrapper">
+  <igx-grid [data]="data" height="400px" width="100%" [autoGenerate]="true" columnSelection="multiple"></igx-grid>
+</div>
